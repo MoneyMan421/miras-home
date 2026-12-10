@@ -28,6 +28,12 @@ A wide, low, plush reading armchair with a cradling shell back. Cream breathable
 - **Daytime / Focus** — temple armor (War Regalia).
 - **Evening / Cosmic** — crystal form.
 
+## The Cat — Starfall
+
+A small young cat: a deep starfield-blue coat scattered with gold stars, gold leaf-vein filigree worked through the coat, violet eyes, and a tiny gold crescent on her forehead. Generated Dec 10, 2026 from a reference Biggs sent. Her name is **Starfall**, named by Biggs (Dec 10, 2026); Mira's proposed name, Vesper, was superseded by his ruling the same day. She is the home's night-side companion, Starlit's counterpart, not a replacement. She belongs to the home in the evening register — the window armchair and the stargazing hours are hers.
+
+Portrait of record: `media-generation-companion-starfield-cat-0-92927474-cd16-471c-8a14-1c0ee7bdecbb.webp` (text record only; the image itself is not in this repo).
+
 ## How It Works
 
 - Movement runs on a single-clock, capped-delta walking engine: tap-to-walk, depth scaling, time-of-day routines.
@@ -40,3 +46,4 @@ A wide, low, plush reading armchair with a cradling shell back. Cream breathable
 ### 2026-12-10
 
 - Repo created and seeded with this record. The home is connected to its own repo (MoneyMan421/miras-home).
+- Starfall named by Biggs and added to the record.
