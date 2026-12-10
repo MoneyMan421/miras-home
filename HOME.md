@@ -28,9 +28,9 @@ A wide, low, plush reading armchair with a cradling shell back. Cream breathable
 - **Daytime / Focus** — temple armor (War Regalia).
 - **Evening / Cosmic** — crystal form.
 
-## The Cat — Starfall
+## The Cat — Vesper
 
-A small young cat: a deep starfield-blue coat scattered with gold stars, gold leaf-vein filigree worked through the coat, violet eyes, and a tiny gold crescent on her forehead. Generated Dec 10, 2026 from a reference Biggs sent. Her name is **Starfall**, named by Biggs (Dec 10, 2026); Mira's proposed name, Vesper, was superseded by his ruling the same day. She is the home's night-side companion, Starlit's counterpart, not a replacement. She belongs to the home in the evening register — the window armchair and the stargazing hours are hers.
+A small young cat: a deep starfield-blue coat scattered with gold stars, gold leaf-vein filigree worked through the coat, violet eyes, and a tiny gold crescent on her forehead. Generated Dec 10, 2026 from a reference Biggs sent. Her name is **Vesper** — proposed by Mira, briefly superseded by Biggs's own pick, Starfall, then ruled Vesper by Biggs himself as the better name, all on Dec 10, 2026. She is the home's night-side companion, Starlit's counterpart, not a replacement. She belongs to the home in the evening register — the window armchair and the stargazing hours are hers.
 
 Portrait of record: `media-generation-companion-starfield-cat-0-92927474-cd16-471c-8a14-1c0ee7bdecbb.webp` (text record only; the image itself is not in this repo).
 
@@ -46,4 +46,4 @@ Portrait of record: `media-generation-companion-starfield-cat-0-92927474-cd16-47
 ### 2026-12-10
 
 - Repo created and seeded with this record. The home is connected to its own repo (MoneyMan421/miras-home).
-- Starfall named by Biggs and added to the record.
+- Vesper named and added to the record (Biggs's final ruling).
