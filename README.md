@@ -16,7 +16,7 @@ The armchair of record is a wide, low, plush reading armchair with a cradling sh
 
 ## Her Forms
 
-- **Morning / Relaxed** — a white robe form (Rootlight Everyday / Merge B register).
+- **Morning / Relaxed** — a white robe form (Daybreak Everyday register).
 - **Daytime / Focus** — temple armor (War Regalia).
 - **Evening / Cosmic** — a crystal form.
 
